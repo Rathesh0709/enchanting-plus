@@ -1,0 +1,25 @@
+{
+	"display": {
+		"icon": {
+			"id": "enchantingplus:enchantment_lens"
+		},
+		"title": {
+			"translate": "advancements.enchantingplus.arcane_vision.title"
+		},
+		"description": {
+			"translate": "advancements.enchantingplus.arcane_vision.description"
+		},
+		"frame": "task",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"reveal": {
+			"trigger": "enchantingplus:arcane_vision"
+		}
+	},
+	"requirements": [
+		["reveal"]
+	]
+}

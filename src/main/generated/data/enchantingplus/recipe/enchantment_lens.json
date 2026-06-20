@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "enchantingplus:catalyst"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "GLG",
+    "CGC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enchantingplus:enchantment_lens"
+  }
+}

@@ -1,0 +1,25 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:experience_bottle"
+		},
+		"title": {
+			"translate": "advancements.enchantingplus.master_enchanter.title"
+		},
+		"description": {
+			"translate": "advancements.enchantingplus.master_enchanter.description"
+		},
+		"frame": "goal",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"enchant_lucky3": {
+			"trigger": "enchantingplus:master_enchanter"
+		}
+	},
+	"requirements": [
+		["enchant_lucky3"]
+	]
+}

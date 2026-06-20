@@ -1,0 +1,30 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:potion"
+		},
+		"title": {
+			"translate": "advancements.enchantingplus.lucky_day.title"
+		},
+		"description": {
+			"translate": "advancements.enchantingplus.lucky_day.description"
+		},
+		"frame": "task",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"gain_effect": {
+			"trigger": "minecraft:effects_changed",
+			"conditions": {
+				"effects": {
+					"enchantingplus:lucky_enchanter": {}
+				}
+			}
+		}
+	},
+	"requirements": [
+		["gain_effect"]
+	]
+}

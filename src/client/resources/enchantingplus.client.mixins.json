@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.enchantingplus.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"AnvilScreenMixin",
+		"EnchantmentScreenMixin",
+		"SlotAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

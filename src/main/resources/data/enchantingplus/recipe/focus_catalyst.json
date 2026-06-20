@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"CCC",
+		"CDC",
+		"CCC"
+	],
+	"key": {
+		"C": {
+			"item": "enchantingplus:catalyst"
+		},
+		"D": {
+			"item": "minecraft:diamond"
+		}
+	},
+	"result": {
+		"id": "enchantingplus:focus_catalyst",
+		"count": 1
+	}
+}

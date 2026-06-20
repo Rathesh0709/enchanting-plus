@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "enchantingplus",
+	"version": "${version}",
+	"name": "Enchanting Plus",
+	"description": "Improves the vanilla enchanting experience: reroll enchantment offers, preview every enchantment with the Enchantment Lens, and brew temporary luck with the Lucky Enchanter effect.",
+	"authors": [
+		"Enchanting Plus"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/enchantingplus/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.enchantingplus.EnchantingPlus"
+		],
+		"client": [
+			"com.enchantingplus.client.EnchantingPlusClient"
+		],
+		"fabric-datagen": [
+			"com.enchantingplus.datagen.EnchantingPlusDataGenerator"
+		]
+	},
+	"mixins": [
+		"enchantingplus.mixins.json",
+		{
+			"config": "enchantingplus.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.5",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {}
+}

@@ -1,0 +1,36 @@
+{
+	"item.enchantingplus.enchantment_lens": "Enchantment Lens",
+	"item.enchantingplus.enchantment_lens.tooltip": "Hold in offhand at an enchanting table to reveal all enchantments.",
+	"item.enchantingplus.catalyst": "Catalyst",
+	"item.enchantingplus.catalyst.charges": "Charges: %s/%s",
+	"item.enchantingplus.focus_catalyst": "Focus Catalyst",
+	"item.enchantingplus.focus_catalyst.tooltip.1": "Concentrates magical energy.",
+	"item.enchantingplus.focus_catalyst.tooltip.2": "All enchantment offers become maximum tier.",
+	"item.enchantingplus.ancient_catalyst": "Ancient Catalyst",
+	"item.enchantingplus.ancient_catalyst.tooltip.1": "Hold in your offhand while using an anvil.",
+	"item.enchantingplus.ancient_catalyst.tooltip.2": "Lifts the \"Too Expensive!\" limit.",
+
+	"effect.enchantingplus.lucky_enchanter": "Lucky",
+
+	"item.minecraft.potion.effect.lucky_enchanter": "Potion of Lucky Enchanter",
+	"item.minecraft.splash_potion.effect.lucky_enchanter": "Splash Potion of Lucky Enchanter",
+	"item.minecraft.lingering_potion.effect.lucky_enchanter": "Lingering Potion of Lucky Enchanter",
+	"item.minecraft.tipped_arrow.effect.lucky_enchanter": "Arrow of Lucky Enchanter",
+
+	"itemGroup.enchantingplus.general": "Enchanting Plus",
+
+	"screen.enchantingplus.reroll": "Reroll",
+	"screen.enchantingplus.reroll.tooltip": "Reroll enchantment offers (%s XP level(s)).",
+	"screen.enchantingplus.preview.title": "Enchantment Lens",
+	"screen.enchantingplus.preview.slot": "Option %s",
+	"screen.enchantingplus.preview.empty": "No enchantments available.",
+
+	"advancements.enchantingplus.better_odds.title": "Better Odds",
+	"advancements.enchantingplus.better_odds.description": "Reroll enchantment offers for the first time.",
+	"advancements.enchantingplus.arcane_vision.title": "Arcane Vision",
+	"advancements.enchantingplus.arcane_vision.description": "Reveal hidden enchantments with the Enchantment Lens.",
+	"advancements.enchantingplus.lucky_day.title": "Lucky Day",
+	"advancements.enchantingplus.lucky_day.description": "Gain the Lucky Enchanter effect.",
+	"advancements.enchantingplus.master_enchanter.title": "Master Enchanter",
+	"advancements.enchantingplus.master_enchanter.description": "Enchant an item while under the Lucky Enchanter effect."
+}
